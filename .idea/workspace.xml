@@ -4,16 +4,35 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d2c4c041-1e8c-4632-b476-0ce438b76bdd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/pract5.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1/input.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1/output.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/1/solution.py" afterDir="false" />
+    <list default="true" id="d2c4c041-1e8c-4632-b476-0ce438b76bdd" name="Changes" comment="/">
+      <change afterPath="$PROJECT_DIR$/10/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/10/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/10/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/2/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/3/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/3/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/3/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/4/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/4/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/4/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/5/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/5/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/5/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/7/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/7/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/7/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/8/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/8/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/8/solution.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9/input.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9/simple/output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9/solution.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +49,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;vmikityuk-tech&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/vmikityuk-tech/pract4.git&quot;,
+    &quot;accountId&quot;: &quot;16c6b4b9-bac7-4c66-8995-8445ac34e88d&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2
 }</component>
@@ -41,17 +72,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.1.executor": "Run",
-    "Python.2.executor": "Run",
-    "Python.solution.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.solution.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\PycharmProjects\pract5\9\simple" />
+      <recent name="C:\Users\user\PycharmProjects\pract5\2" />
+      <recent name="C:\Users\user\PycharmProjects\pract5\1" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -67,6 +105,19 @@
       <option name="presentableId" value="Default" />
       <updated>1796655014147</updated>
     </task>
+    <task id="LOCAL-00001" summary="/">
+      <option name="closed" value="true" />
+      <created>1796662199953</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796662199953</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="/" />
+    <option name="LAST_COMMIT_MESSAGE" value="/" />
   </component>
 </project>
